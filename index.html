@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuantumShield Gateway</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- 🔹 Navbar -->
+    <div class="navbar">
+        <h2>🔐 QuantumShield Gateway</h2>
+        <span class="status">Quantum Safe: ENABLED ✅</span>
+    </div>
+
+    <!-- 🔹 Main Container -->
+    <div class="container">
+
+        <!-- Title -->
+        <h1>Post-Quantum Secure Reverse Proxy</h1>
+        <p class="subtitle">
+            Protecting cloud communication using Kyber & Dilithium
+        </p>
+
+        <!-- Button -->
+        <button onclick="sendRequest()">🚀 Send Secure Request</button>
+
+        <!-- Flow Section -->
+        <div class="flow">
+            <div class="step">Client</div>
+            <div class="arrow">→</div>
+            <div class="step">Reverse Proxy</div>
+            <div class="arrow">→</div>
+            <div class="step">PQC Tunnel</div>
+            <div class="arrow">→</div>
+            <div class="step">Cloud</div>
+        </div>
+
+        <!-- Logs -->
+        <div class="logs-box">
+            <h3>📊 Live Logs</h3>
+            <div id="logs"></div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
